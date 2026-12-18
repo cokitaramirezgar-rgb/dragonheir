@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="dragonheir"
+version="${mod_version}"
+displayName="Dragon Heir"
+description='''
+Un mod inspirado en las historias de jóvenes héroes dragón y comunidades mágicas ocultas.
+Transfórmate en dragón, vuela, respira fuego y domina tu chi.
+'''
+
+[[dependencies.dragonheir]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.262,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.dragonheir]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
